@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario SpringBoot</title>
+</head>
+<body>
+<header>
+  <h1>Formulario Spring</h1>
+</header>
+<main>
+  <p>Escribe tu nombre y haz clic en enviar:</p>
+
+  <form action="/nombre" method="post">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required>
+    <button type="submit">Enviar</button>
+  </form>
+
+</main>
+</body>
+</html>
